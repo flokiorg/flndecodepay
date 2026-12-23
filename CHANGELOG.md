@@ -1,11 +1,15 @@
 # Changelog
 
-## [1.0.6-rc.1]
+## [1.0.6]
 
 ### Changed
 
-- Updates `flnd` to v0.2.6-rc.1 and `go-flokicoin` to v0.26.4-rc.1, taking the
+- Updates `flnd` to v0.2.6 and `go-flokicoin` to v0.26.4, taking the
   latest Flokicoin libraries. (#6)
+
+### Fixed
+
+- Builds with Go 1.26.12 and `golang.org/x/net` v0.65.0, which closes the reachable vulnerabilities in Go 1.26.8 and the older `x/net`. (#7)
 
 ## [1.0.5]
 
